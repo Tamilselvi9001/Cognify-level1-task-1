@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Natura</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Lora:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">&#9670; Natura</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="form.html" class="active">Contact</a></li>
+      <li><a href="nav.html">Explore</a></li>
+    </ul>
+  </nav>
+
+  <main class="form-page">
+    <div class="form-container">
+      <span class="eyebrow">Reach Out</span>
+      <h2>Leave Your <em>Message</em></h2>
+      <p class="form-desc">We'd love to hear from you. Drop your email and we'll be in touch shortly.</p>
+
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="input-group">
+          <label for="email">Your Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          />
+        </div>
+        <button type="submit" class="submit-btn">
+          <span>Send Message</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2L15 22 11 13 2 9l20-7z"/>
+          </svg>
+        </button>
+      </form>
+
+      <div class="success-msg" id="successMsg">
+        &#10003; Message sent! We'll get back to you soon.
+      </div>
+    </div>
+
+    <div class="form-deco">
+      <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&q=80" alt="Forest light"/>
+    </div>
+  </main>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('successMsg').classList.add('visible');
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
